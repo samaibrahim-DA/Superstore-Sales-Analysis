@@ -70,5 +70,4 @@ Superstore-Sales-Analysis
 └── README.md
 
 ## 👩‍💻 Author
-Somia Amer - [LinkedIn](www.linkedin.com/in/somia-amer-800a77231 ) - 
-[GitHub](https://github.com/somia213)
+Sama Ibrahim
